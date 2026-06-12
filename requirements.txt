@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit
+joblib
+beautifulsoup4
+
+#python3.11 -m pip install -r requirements.txt
+#python3.11 -m src.train_model
+#python3.11 -m streamlit run app.py

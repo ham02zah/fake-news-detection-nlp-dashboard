@@ -1,0 +1,9 @@
+{
+    "best_model": "Linear SVM",
+    "evaluation_note": "Metrics are calculated after duplicate removal, source artifact removal, and reduced TF-IDF feature capacity to reduce inflated dataset leakage.",
+    "accuracy": 0.987322424024456,
+    "precision": 0.9854768436340164,
+    "recall": 0.9917180902890549,
+    "f1_score": 0.988587616349656,
+    "roc_auc": 0.998877301435552
+}

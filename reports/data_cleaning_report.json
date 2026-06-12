@@ -1,0 +1,9 @@
+{
+    "original_rows": 44898,
+    "rows_after_null_and_short_article_removal": 42590,
+    "rows_after_duplicate_removal": 37071,
+    "duplicates_removed": 5519,
+    "fake_articles": 16546,
+    "real_articles": 20525,
+    "note": "This training script removes source artifacts and duplicates to reduce inflated performance caused by dataset shortcuts."
+}
